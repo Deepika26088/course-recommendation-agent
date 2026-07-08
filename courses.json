@@ -1,0 +1,74 @@
+[
+  {
+    "course": "Python Basics",
+    "level": "Beginner",
+    "prerequisites": [],
+    "description": "Learn Python programming fundamentals."
+  },
+  {
+    "course": "Object-Oriented Programming",
+    "level": "Beginner",
+    "prerequisites": ["Python Basics"],
+    "description": "Understand classes, objects, and inheritance."
+  },
+  {
+    "course": "Data Structures",
+    "level": "Intermediate",
+    "prerequisites": ["Python Basics"],
+    "description": "Learn arrays, linked lists, stacks, queues, and trees."
+  },
+  {
+    "course": "Algorithms",
+    "level": "Intermediate",
+    "prerequisites": ["Data Structures"],
+    "description": "Learn searching, sorting, and optimization."
+  },
+  {
+    "course": "SQL",
+    "level": "Beginner",
+    "prerequisites": [],
+    "description": "Learn relational databases and SQL queries."
+  },
+  {
+    "course": "Statistics",
+    "level": "Intermediate",
+    "prerequisites": [],
+    "description": "Probability and statistics for data science."
+  },
+  {
+    "course": "Machine Learning",
+    "level": "Intermediate",
+    "prerequisites": ["Python Basics", "Statistics"],
+    "description": "Build predictive machine learning models."
+  },
+  {
+    "course": "Deep Learning",
+    "level": "Advanced",
+    "prerequisites": ["Machine Learning"],
+    "description": "Neural networks and deep learning."
+  },
+  {
+    "course": "Natural Language Processing",
+    "level": "Advanced",
+    "prerequisites": ["Machine Learning"],
+    "description": "Build AI systems that understand text."
+  },
+  {
+    "course": "Computer Vision",
+    "level": "Advanced",
+    "prerequisites": ["Deep Learning"],
+    "description": "Build image recognition applications."
+  },
+  {
+    "course": "Git & GitHub",
+    "level": "Beginner",
+    "prerequisites": [],
+    "description": "Version control and collaboration."
+  },
+  {
+    "course": "Power BI",
+    "level": "Intermediate",
+    "prerequisites": ["SQL"],
+    "description": "Business intelligence dashboards."
+  }
+]
